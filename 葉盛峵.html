@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>葉盛峵個人網頁</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0px 0px 10px gray;
+}
+
+img{
+    width:250px;
+    border-radius:15px;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Yeh-Sheng Jung</h1>
+
+<img src="ethan.jpg.jpeg">
+
+<h2>Asia University</h2>
+
+<p>
+Department of Information Engineering 2A
+</p>
+
+<p>
+Student ID：113021017
+</p>
+
+<p>
+Email：ethanyeh0118@gmail.com
+</p>
+
+<h2>About Me</h2>
+
+<p>
+我是亞洲大學資訊工程系的學生。
+我對人工智慧、程式設計和雲端運算感興趣。
+</p>
+
+<button onclick="showMessage()">
+Click Me
+</button>
+
+<p id="demo"></p>
+
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("demo").innerHTML =
+    "Welcome to Ethan's Personal Website!";
+}
+</script>
+
+</body>
+</html>
